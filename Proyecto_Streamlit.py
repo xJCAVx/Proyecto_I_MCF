@@ -29,7 +29,19 @@ nombres_activos = {
 #Obtenemos la información de nuestros activos
 df_precios=obtener_datos(activos)
 
-st.title("Evaluación de métricas de riesgo y rendimiento para activos financieros")
+st.markdown("""
+            <h1 style="
+                text-align:center; 
+                font-size:60px; 
+                margin-top:0px; 
+                padding-top:0px;
+                font-family: 'Segoe UI';
+                col_or: #000000;
+            ">
+            Análisis de Riesgo de Mercado
+            </h1>
+            """, unsafe_allow_html=True)
+st.header("Value at Risk y Expected Shortfall")
 
 #Caja de selección de activos
 activo_seleccionado = st.selectbox("Selecciona una activo", activos)
