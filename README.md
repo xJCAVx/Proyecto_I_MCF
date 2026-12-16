@@ -4,10 +4,6 @@ Interactive dashboard that evaluates **risk and return metrics for equities**, c
 
 **Live demo:** https://proyecto-mcf.streamlit.app/
 
-![alt text](image.png)
-
-![alt text](image-1.png)
-
 ![alt text](image-2.png)
 
 ![alt text](image-3.png)
